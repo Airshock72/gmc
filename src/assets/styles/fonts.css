@@ -1,0 +1,7 @@
+/*
+  Manrope and Inter have no Georgian glyphs, so Noto Sans Georgian covers that script in both stacks.
+  Files are split by unicode-range: the browser downloads only the scripts a page actually uses.
+*/
+@import "@fontsource-variable/manrope/index.css";
+@import "@fontsource-variable/inter/index.css";
+@import "@fontsource-variable/noto-sans-georgian/index.css";

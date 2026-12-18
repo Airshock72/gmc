@@ -1,0 +1,160 @@
+@layer components {
+  .app-btn {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    min-height: 52px;
+    padding: 14px 26px;
+    overflow: hidden;
+    border: 1px solid transparent;
+    border-radius: 999px;
+    font-size: var(--text-button);
+    font-weight: 600;
+    line-height: var(--text-button--line-height);
+    text-align: center;
+    transition:
+      background-color 0.25s ease,
+      border-color 0.25s ease,
+      color 0.25s ease,
+      box-shadow 0.35s ease,
+      translate 0.25s var(--ease-premium);
+
+    /* A band of light that crosses the button on hover. */
+    &::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(105deg, transparent 30%, rgba(255, 255, 255, 0.35) 50%, transparent 70%);
+      translate: -101% 0;
+      pointer-events: none;
+    }
+
+    &:hover {
+      translate: 0 -2px;
+
+      &::after {
+        translate: 101% 0;
+        transition: translate 0.8s var(--ease-premium);
+      }
+    }
+
+    &:active {
+      translate: 0 0;
+    }
+
+    &:focus-visible {
+      border-radius: 999px;
+    }
+  }
+
+  .app-btn-compact {
+    min-height: 44px;
+    padding: 10px 20px;
+  }
+
+  .app-btn-primary {
+    border: 0;
+    background: var(--gradient-button);
+    color: var(--button-ink);
+    box-shadow: 0 8px 24px rgba(31, 106, 102, 0.25);
+
+    &:hover {
+      box-shadow: 0 12px 32px rgba(31, 106, 102, 0.42);
+    }
+  }
+
+  .app-btn-secondary {
+    background: var(--glass);
+    border-color: var(--field-border);
+    color: var(--color-primary);
+
+    &:hover {
+      border-color: var(--color-primary);
+    }
+  }
+
+  .app-btn-accent {
+    border: 0;
+    background: linear-gradient(120deg, #c4ebe3 0%, #8fd3c8 100%);
+    color: var(--color-primary-dark);
+
+    &:hover {
+      box-shadow: 0 10px 30px rgba(143, 211, 200, 0.35);
+    }
+  }
+
+  .app-btn-ghost {
+    border-color: rgba(255, 255, 255, 0.35);
+    color: #ffffff;
+
+    &:hover {
+      border-color: #ffffff;
+    }
+  }
+
+  .arrow-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    min-height: 44px;
+    font-size: var(--text-button);
+    font-weight: 600;
+    color: var(--color-primary);
+  }
+
+  .arrow-icon {
+    flex-shrink: 0;
+    transition: translate 0.3s var(--ease-premium);
+  }
+
+  :is(.app-btn, .arrow-link, .group):hover .arrow-icon {
+    translate: 2px -2px;
+  }
+
+  /* The line enters from the left and leaves to the right. */
+  .nav-link {
+    position: relative;
+
+    &::after {
+      content: '';
+      position: absolute;
+      right: 0;
+      bottom: 8px;
+      left: 0;
+      height: 2px;
+      border-radius: 2px;
+      background: linear-gradient(90deg, var(--color-accent), var(--color-primary));
+      transform: scaleX(0);
+      transform-origin: right;
+      transition: transform 0.35s cubic-bezier(0.65, 0.05, 0.36, 1);
+    }
+
+    &:is(:hover, :focus-visible)::after {
+      transform: scaleX(1);
+      transform-origin: left;
+    }
+  }
+
+  .icon-btn {
+    display: inline-flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    border-radius: 999px;
+    color: var(--color-primary);
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+
+    &:hover {
+      background: var(--field-hover);
+    }
+
+    &:focus-visible {
+      border-radius: 999px;
+    }
+  }
+}

@@ -1,0 +1,52 @@
+@layer components {
+  .card-surface {
+    border: 1px solid var(--card-border);
+    background: var(--gradient-card);
+    box-shadow: var(--shadow-card);
+  }
+
+  .icon-badge {
+    display: inline-flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    width: 52px;
+    height: 52px;
+    border-radius: 16px;
+    background: var(--gradient-icon);
+    color: var(--color-primary);
+    transition: rotate 0.4s var(--ease-premium), scale 0.4s var(--ease-premium);
+  }
+
+  .group:hover .icon-badge {
+    rotate: -6deg;
+    scale: 1.08;
+  }
+
+  /* On each word or letter too: SplitText wraps them, and a background does not clip through the wrappers. */
+  .text-gradient,
+  .text-gradient .split-part {
+    background: var(--gradient-title);
+    background-clip: text;
+    color: transparent;
+  }
+
+  /* The gradient stops at the edge of the box, and Georgian letters hang below it. */
+  .text-gradient,
+  .text-gradient .split-part {
+    padding-bottom: 0.2em;
+    margin-bottom: -0.2em;
+  }
+
+  /* Once split, only the parts are painted. */
+  .text-gradient:has(.split-part) {
+    background: none;
+  }
+
+  .aurora {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(60px);
+    pointer-events: none;
+  }
+}
