@@ -12,6 +12,7 @@ React 19, TypeScript, Vite 8, Tailwind CSS 4, GSAP, React Router 7 and lucide-re
 | `npm run dev` | Dev server on http://localhost:3000 |
 | `npm run check-all` | ESLint and type check |
 | `npm run build:production` | Production build in `dist/` with the IIS `web.config` |
+| `npm run deploy` | Builds for https://airshock72.github.io/gmc/ and publishes to the `gh-pages` branch |
 
 ## Structure
 

@@ -8,6 +8,8 @@
     "build:dev": "tsc -b && vite build --mode development",
     "build:test": "tsc -b && vite build --mode test && copy web.config.test dist\\web.config",
     "build:production": "tsc -b && vite build --mode production && copy web.config.prod dist\\web.config",
+    "build:github": "tsc -b && vite build --mode github",
+    "deploy": "npm run build:github && node build/deploy.ts",
     "lint": "eslint .",
     "preview": "vite preview",
     "check-all": "npx eslint ./src && npx tsc -b --pretty false --noEmit"

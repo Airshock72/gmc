@@ -26,7 +26,7 @@ export const en: Dictionary = {
     newTab: 'opens in a new tab'
   },
   seo: {
-    title: 'GMC',
+    title: 'GMC | Dental clinic in Tbilisi, Georgia',
     description: 'GMC dental clinic at Viktor Kupradze Street 74, Tbilisi. General and aesthetic dentistry, orthodontics and implants. Call to arrange your visit.',
     brand: 'GMC'
   },

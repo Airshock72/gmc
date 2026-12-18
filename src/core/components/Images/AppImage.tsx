@@ -15,7 +15,7 @@ const AppImage = ({ image, sizes, className = '', isPriority = false, isDecorati
   const { locale } = useLocale()
   const { file, widths, ratio, alt }: ImageAsset = images[image]
   const largest = widths[widths.length - 1]
-  const getUrl = (width: number) => `/images/${file}-${width}.webp`
+  const getUrl = (width: number) => `${import.meta.env.BASE_URL}images/${file}-${width}.webp`
 
   return (
     <img
