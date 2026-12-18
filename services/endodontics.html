@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ka">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#eaf6f4" />
+    <link rel="icon" type="image/svg+xml" href="/gmc/favicon.svg" />
+
+    <!-- Runs before the first paint, so the page never flashes in the wrong theme. Keep in sync with src/core/theme. -->
+    <script>
+      (function () {
+        var theme = null
+        try { theme = localStorage.getItem('gmc-theme') } catch (error) { /* Storage can be blocked. */ }
+        if (theme !== 'dark' && theme !== 'light') theme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
+        document.documentElement.dataset.theme = theme
+        document.querySelector('meta[name="theme-color"]').content = theme === 'dark' ? '#061719' : '#eaf6f4'
+      })()
+    </script>
+
+    <!-- Georgian defaults for crawlers that do not run JavaScript. build/seo.ts writes them per page at build time, src/hooks/useSeo.ts updates them in the browser. -->
+    <title>ენდოდონტია | GMC</title>
+    <meta name="description" content="ფესვის არხების მკურნალობა კბილის შესანარჩუნებლად. ენდოდონტია კბილის შიდა ქსოვილს, პულპას, მკურნალობს. მისი მიზანია ანთებული ან ინფიცირებული კბილის შენარჩუნება, როცა ეს შესაძლებელია." />
+    <meta name="robots" content="index, follow" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="GMC" />
+    <meta property="og:title" content="ენდოდონტია | GMC" />
+    <meta property="og:description" content="ფესვის არხების მკურნალობა კბილის შესანარჩუნებლად. ენდოდონტია კბილის შიდა ქსოვილს, პულპას, მკურნალობს. მისი მიზანია ანთებული ან ინფიცირებული კბილის შენარჩუნება, როცა ეს შესაძლებელია." />
+    <meta property="og:image" content="https://airshock72.github.io/gmc/images/og-image.jpg" />
+    <meta property="og:locale" content="ka_GE" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="application/ld+json" id="structured-data">{"@context":"https://schema.org","@graph":[{"@type":"Dentist","@id":"https://airshock72.github.io/gmc/#clinic","name":"GMC","alternateName":"Dental clinic GMS","description":"GMC სტომატოლოგიური კლინიკა თბილისში, ვიქტორ კუპრაძის ქუჩა 74. თერაპია, ორთოდონტია, იმპლანტაცია, ესთეტიკური სტომატოლოგია. ვიზიტისთვის დაგვირეკეთ.","url":"https://airshock72.github.io/gmc/","image":"https://airshock72.github.io/gmc/images/og-image.jpg","telephone":"+995 599 58 69 00","address":{"@type":"PostalAddress","streetAddress":"Viktor Kupradze Street 74, Building 2","addressLocality":"Tbilisi","postalCode":"0163","addressCountry":"GE"},"openingHoursSpecification":{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"11:00","closes":"18:00"},"geo":{"@type":"GeoCoordinates","latitude":41.7129521,"longitude":44.8798244},"hasMap":"https://www.google.com/maps/place/Dental+clinic+GMS+%E2%80%9C%E1%83%AF%E1%83%98+%E1%83%94%E1%83%9B+%E1%83%94%E1%83%A1%E2%80%9D%F0%9F%A6%B7/@41.7129561,44.8772495,17z/data=!3m1!4b1!4m6!3m5!1s0x40441342c6677cdb:0x61934b3e4deca02!8m2!3d41.7129521!4d44.8798244!16s%2Fg%2F11tdpcrqh9","sameAs":["https://www.facebook.com/p/GMC-Clinic-61575632738798/"]},{"@type":"WebSite","@id":"https://airshock72.github.io/gmc/#website","name":"GMC","url":"https://airshock72.github.io/gmc/","inLanguage":["ka","en"]},{"@type":"Service","name":"ენდოდონტია","description":"ენდოდონტია კბილის შიდა ქსოვილს, პულპას, მკურნალობს. მისი მიზანია ანთებული ან ინფიცირებული კბილის შენარჩუნება, როცა ეს შესაძლებელია.","url":"https://airshock72.github.io/gmc/services/endodontics","provider":{"@id":"https://airshock72.github.io/gmc/#clinic"},"areaServed":"Tbilisi","hasOfferCatalog":{"@type":"OfferCatalog","name":"ენდოდონტია","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"ფესვის არხის მკურნალობა","description":"არხების გაწმენდა, დამუშავება და დახშობა, რის შემდეგაც კბილი აღდგება."}}]}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"მთავარი","item":"https://airshock72.github.io/gmc/"},{"@type":"ListItem","position":2,"name":"ენდოდონტია","item":"https://airshock72.github.io/gmc/services/endodontics"}]}]}</script>
+    <script type="module" crossorigin src="/gmc/assets/index-Bn0ixC69.js"></script>
+    <link rel="modulepreload" crossorigin href="/gmc/assets/rolldown-runtime-XKyaHtl9.js">
+    <link rel="modulepreload" crossorigin href="/gmc/assets/vendor-react-DYAPL0fp.js">
+    <link rel="modulepreload" crossorigin href="/gmc/assets/vendor-iubTmLZE.js">
+    <link rel="stylesheet" crossorigin href="/gmc/assets/index-C8-ydlvo.css">
+    <link rel="canonical" href="https://airshock72.github.io/gmc/services/endodontics" />
+    <link rel="alternate" hreflang="ka" href="https://airshock72.github.io/gmc/services/endodontics" />
+    <link rel="alternate" hreflang="en" href="https://airshock72.github.io/gmc/en/services/endodontics" />
+    <link rel="alternate" hreflang="x-default" href="https://airshock72.github.io/gmc/services/endodontics" />
+    <meta property="og:url" content="https://airshock72.github.io/gmc/services/endodontics" />
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
