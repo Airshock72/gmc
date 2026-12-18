@@ -1,5 +1,7 @@
 # GMC: website
 
+**Live demo: https://airshock72.github.io/gmc/**
+
 Public website for the GMC dental clinic, Tbilisi. Georgian at `/`, English at `/en`.
 
 React 19, TypeScript, Vite 8, Tailwind CSS 4, GSAP, React Router 7 and lucide-react.
